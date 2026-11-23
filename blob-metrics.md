@@ -5,3 +5,4 @@
 - [2026-11-16 01:07 UTC] Blob Base Fee: 1 wei | DA Utilization: 70%
 - [2026-11-18 02:56 UTC] Blob Base Fee: 1 wei | DA Utilization: 80%
 - [2026-11-19 02:39 UTC] Blob Base Fee: 1 wei | DA Utilization: 83%
+- [2026-11-23 01:48 UTC] Blob Base Fee: 1 wei | DA Utilization: 48%
